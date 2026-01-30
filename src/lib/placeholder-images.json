@@ -1,3 +1,88 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "gold",
+      "description": "A precious metal, often seen as a safe-haven asset.",
+      "imageUrl": "https://images.unsplash.com/photo-1610375461369-d613b564f4c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxnb2xkJTIwYmFyc3xlbnwwfHx8fDE3Njk2Nzk0ODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gold bars"
+    },
+    {
+      "id": "silver",
+      "description": "A precious metal with industrial and investment demand.",
+      "imageUrl": "https://images.unsplash.com/photo-1616536368140-b72728606086?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzaWx2ZXIlMjBiYXJzfGVufDB8fHx8MTc2OTc3MjExMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "silver bars"
+    },
+    {
+      "id": "crude-oil",
+      "description": "A vital global energy commodity.",
+      "imageUrl": "https://images.unsplash.com/photo-1633829131104-e2134f75c6e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxvaWwlMjByaWd8ZW58MHx8fHwxNzY5NzAwMjMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "oil rig"
+    },
+    {
+      "id": "lithium",
+      "description": "A key component in batteries for electric vehicles and electronics.",
+      "imageUrl": "https://images.unsplash.com/photo-1709141394330-1813c048b874?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsaXRoaXVtJTIwbWluZXxlbnwwfHx8fDE3Njk3NzIxMTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lithium mine"
+    },
+    {
+      "id": "sagar-corporation",
+      "description": "A diversified conglomerate with interests in shipping and logistics.",
+      "imageUrl": "https://images.unsplash.com/photo-1613690399151-65ea69478674?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjYXJnbyUyMHNoaXB8ZW58MHx8fHwxNzY5NzcwODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cargo ship"
+    },
+    {
+      "id": "nithin-limited",
+      "description": "A leading fintech platform for retail investors.",
+      "imageUrl": "https://images.unsplash.com/photo-1644143153639-3d796505f750?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0cmFkaW5nJTIwZGFzaGJvYXJkfGVufDB8fHx8MTc2OTc3MjExMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "trading dashboard"
+    },
+    {
+      "id": "skyforge-tech",
+      "description": "An innovative cloud computing and enterprise software company.",
+      "imageUrl": "https://images.unsplash.com/photo-1555589228-5dc844368071?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzZXJ2ZXIlMjBjaXJjdWl0fGVufDB8fHx8MTc2OTY5MDQ1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "server circuit"
+    },
+    {
+      "id": "greenpulse-energy",
+      "description": "A renewable energy producer specializing in wind and solar power.",
+      "imageUrl": "https://images.unsplash.com/photo-1521394377364-ca65e440976b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3aW5kJTIwdHVyYmluZXxlbnwwfHx8fDE3Njk2NzYwNDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wind turbine"
+    },
+    {
+      "id": "quantumnest-ai",
+      "description": "A research lab and pioneer in artificial general intelligence.",
+      "imageUrl": "https://images.unsplash.com/photo-1765046255517-412341954c4c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhYnN0cmFjdCUyMG5ldXJhbHxlbnwwfHx8fDE3Njk3NzIxMTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract neural"
+    },
+    {
+      "id": "urbankart-retail",
+      "description": "A fast-growing e-commerce platform for urban consumers.",
+      "imageUrl": "https://images.unsplash.com/photo-1601598851547-4302969d0614?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzaG9wcGluZyUyMGNhcnR8ZW58MHx8fHwxNzY5Njg5NjgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shopping cart"
+    },
+    {
+      "id": "mednova-pharma",
+      "description": "A pharmaceutical company developing breakthrough treatments.",
+      "imageUrl": "https://images.unsplash.com/photo-1614934273523-1c9f0f666c33?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzY2llbmNlJTIwbGFib3JhdG9yeXxlbnwwfHx8fDE3Njk3NjUxNTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "science laboratory"
+    },
+    {
+      "id": "agronext-india",
+      "description": "An agricultural technology firm improving crop yields and sustainability.",
+      "imageUrl": "https://images.unsplash.com/photo-1504788576473-fa4b594356a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmYXJtJTIwZmllbGR8ZW58MHx8fHwxNzY5NzMzMTE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "farm field"
+    },
+    {
+      "id": "user-avatar",
+      "description": "User profile avatar.",
+      "imageUrl": "https://images.unsplash.com/photo-1521119989659-a83eee488004?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3Njk3NDY1MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "opponent-avatar",
+      "description": "Opponent profile avatar.",
+      "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3Njk3NDY1MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    }
+  ]
 }

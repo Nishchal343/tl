@@ -1,4 +1,4 @@
-"use client";
+'use client';
 
 import { createContext, useContext, useState, ReactNode } from 'react';
 import type { UserProfile, GameState, Asset } from '@/data/mock-data';
@@ -25,6 +25,8 @@ interface AppContextType {
   assets: Asset[];
   opponent: UserProfile | null;
   setOpponent: (opponent: UserProfile | null) => void;
+  cart: string[];
+  setCart: (cart: string[]) => void;
 }
 
 const AppContext = createContext<AppContextType | undefined>(undefined);
@@ -37,6 +39,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const [gameState, setGameState] = useState<GameState>('Lobby');
   const [assets] = useState<Asset[]>(mockAssets);
   const [opponent, setOpponent] = useState<UserProfile | null>(defaultOpponent);
+  const [cart, setCart] = useState<string[]>([]);
 
   const value = {
     user,
@@ -52,6 +55,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
     assets,
     opponent,
     setOpponent,
+    cart,
+    setCart,
   };
 
   return <AppContext.Provider value={value}>{children}</AppContext.Provider>;

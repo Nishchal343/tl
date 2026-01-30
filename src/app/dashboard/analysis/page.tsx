@@ -59,6 +59,10 @@ export default function AnalysisPage() {
     getAnalysis();
   }, []);
 
+  const renderLegend = () => (
+    <p className="text-center mt-2 text-sm text-muted-foreground">Investment by Risk</p>
+  );
+
   if (isLoading) {
     return (
       <div className="flex h-full flex-col items-center justify-center">
@@ -134,7 +138,7 @@ export default function AnalysisPage() {
                                 <Cell key={`cell-${entry.name}`} fill={entry.fill} />
                             ))}
                         </Pie>
-                        <Legend content={<p className="text-center mt-2 text-sm text-muted-foreground">Investment by Risk</p>} />
+                        <Legend content={renderLegend} />
                     </PieChart>
                 </ChartContainer>
             </CardContent>

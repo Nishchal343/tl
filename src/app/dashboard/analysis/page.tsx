@@ -1,6 +1,8 @@
 'use client';
 
+import Link from 'next/link';
 import { useState, useEffect } from 'react';
+import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { mlAnalysisService } from '@/services';
 import { BarChart, PieChart, LineChart, ResponsiveContainer, Bar, XAxis, YAxis, Tooltip, Pie, Cell, Legend } from 'recharts';
